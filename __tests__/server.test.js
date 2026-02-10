@@ -67,6 +67,7 @@ describe("Protected routes", () => {
       expect(response.status).toBe(200);
 
       token = response.text;
+      console.log("TOKEN", token);
 
       expect(token).toBeDefined();
       expect(token).toMatch(/\w+\.\w+\.\w+/);
